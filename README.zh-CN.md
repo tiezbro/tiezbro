@@ -56,6 +56,16 @@ AI native 践行者，agentic coding 被夺舍者。
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tiezbro/paseo-grok-build-cli">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=paseo-grok-build-cli&theme=dark&hide_border=true" />
+          <img alt="paseo-grok-build-cli" src="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=paseo-grok-build-cli&theme=default&hide_border=true" />
+        </picture>
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
