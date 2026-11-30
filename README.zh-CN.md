@@ -42,16 +42,16 @@ AI native 践行者，agentic coding 被夺舍者。
     <td width="50%" valign="top">
       <a href="https://github.com/tiezbro/paseo-agy-acp">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=tiezbro&repo=paseo-agy-acp&theme=dark&hide_border=true" />
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=tiezbro&repo=paseo-agy-acp&theme=default&hide_border=true" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=paseo-agy-acp&theme=dark&hide_border=true" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=paseo-agy-acp&theme=default&hide_border=true" />
         </picture>
       </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/tiezbro/opencode-session-history">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=tiezbro&repo=opencode-session-history&theme=dark&hide_border=true" />
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=tiezbro&repo=opencode-session-history&theme=default&hide_border=true" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=opencode-session-history&theme=dark&hide_border=true" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=tiezbro&repo=opencode-session-history&theme=default&hide_border=true" />
         </picture>
       </a>
     </td>
@@ -81,19 +81,19 @@ AI native 践行者，agentic coding 被夺舍者。
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=tiezbro&show_icons=true&theme=dark&hide_border=true&hide=issues&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=tiezbro&show_icons=true&theme=default&hide_border=true&hide=issues&include_all_commits=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tiezbro&show_icons=true&theme=dark&hide_border=true&hide=issues&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tiezbro&show_icons=true&theme=default&hide_border=true&hide=issues&include_all_commits=true" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tiezbro&layout=compact&theme=dark&hide_border=true&langs_count=8" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tiezbro&layout=compact&theme=default&hide_border=true&langs_count=8" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tiezbro&layout=compact&theme=dark&hide_border=true&langs_count=8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiezbro&layout=compact&theme=default&hide_border=true&langs_count=8" />
 </picture>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=tiezbro&theme=github-dark&hide_border=true&area=true" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tiezbro&theme=github-light&hide_border=true&area=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tiezbro&theme=github-dark&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tiezbro&theme=github-light&hide_border=true&area=true" />
 </picture>
 
 </div>
